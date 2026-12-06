@@ -10,7 +10,7 @@ APP_VERSION = "1.0"
 APP_VERSION_TAG = "V1"
 SCHEMA_VERSION = 2
 
-GITHUB_OWNER = "yuemirgb"
+GITHUB_OWNER = "XuanSi666"
 GITHUB_REPO = "Blender-Manager-CN"
 GITHUB_URL = f"https://github.com/{GITHUB_OWNER}/{GITHUB_REPO}"
 GITHUB_RELEASES_URL = f"{GITHUB_URL}/releases"

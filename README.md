@@ -4,8 +4,8 @@
 
 - **当前版本**：V1.0
 - **运行平台**：Windows 10 / 11
-- **项目地址**：<https://github.com/yuemirgb/Blender-Manager-CN>
-- **下载地址**：<https://github.com/yuemirgb/Blender-Manager-CN/releases>
+- **项目地址**：<https://github.com/XuanSi666/Blender-Manager-CN>
+- **下载地址**：<https://github.com/XuanSi666/Blender-Manager-CN/releases>
 - **许可证**：[PolyForm Noncommercial 1.0.0](LICENSE)（禁止任何形式的商业使用）
 
 ## 软件介绍
@@ -32,7 +32,7 @@ Blender 管家把“版本、插件、偏好、测试、备份”放在同一个
 
 ## 下载与安装
 
-1. 打开 [Releases](https://github.com/yuemirgb/Blender-Manager-CN/releases)，下载 `BlenderManagerCN_1.0_portable.zip`。
+1. 打开 [Releases](https://github.com/XuanSi666/Blender-Manager-CN/releases)，下载 `BlenderManagerCN_1.0_portable.zip`。
 2. 解压到任意目录，双击 `BlenderManagerCN.exe` 运行，无需安装。
 3. 首次运行会在程序目录生成 `data\manager.json`；移动软件时请连同整个文件夹一起复制。
 4. 软件没有代码签名，Windows SmartScreen 提示时选择“更多信息 → 仍要运行”。
@@ -108,6 +108,6 @@ Blender 重置偏好后，启用清单会写入 `userpref.blend`。在偏好快�
 
 ## 反馈与贡献
 
-欢迎通过 [GitHub Issues](https://github.com/yuemirgb/Blender-Manager-CN/issues) 反馈问题或提交 Pull Request。
+欢迎通过 [GitHub Issues](https://github.com/XuanSi666/Blender-Manager-CN/issues) 反馈问题或提交 Pull Request。
 
 提交问题时请说明：Blender 版本、插件名称与版本、操作步骤、错误日志或截图。请勿在 Issue 中上传包含个人路径的完整 `manager.json`。
