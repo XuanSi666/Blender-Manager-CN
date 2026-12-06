@@ -21,3 +21,6 @@ tools/*_results.json
 .vscode/
 .DS_Store
 Thumbs.db
+tools/bench_toggle.json
+tools/test_bridge_versions.json
+tools/*_timing.json
