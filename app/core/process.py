@@ -28,7 +28,7 @@ class ProcResult:
         return self.code == 0 and not self.timed_out
 
 
-def _kill_tree(pid: int) -> bool:
+def _kill_tree(pid: int) -> None:
     if sys.platform.startswith("win"):
         try:
             subprocess.run(["taskkill", "/F", "/T", "/PID", str(pid)],
