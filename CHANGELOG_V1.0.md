@@ -67,7 +67,7 @@
 
 ### 5. 版本号
 
-`app/config.py`、`app/services/database.py` 两处 `APP_VERSION` / `app_version` → `2.0.5`；README 新增 V2.0.5 章节并更新功能说明、已知限制、测试命令。
+`app/config.py`、`app/services/database.py` 两处 `APP_VERSION` / `app_version` → `1.0`；README 新增 V1.0 章节并更新功能说明、已知限制、测试命令。
 
 ## 三、测试结果（`tools/test_v205.py`，31/31 通过）
 
@@ -101,4 +101,4 @@ B 部分（15 项，真实 Blender 5.2 GUI + **临时配置副本**，全程不�
 ## 五、涉及文件
 
 - 修改：`app/core/bridge/bm_bridge.py`、`app/core/live_bridge.py`、`app/ui/pages/addons.py`、`app/ui/pages/install.py`、`app/ui/pages/settings.py`、`app/config.py`、`app/services/database.py`、`README.md`
-- 新增：`app/core/addon_toggle.py`、`tools/test_v205.py`、`tools/test_v205_results.json`、`tools/test_v205_timing.json`、`CHANGELOG_V2.0.5.md`
+- 新增：`app/core/addon_toggle.py`、`tools/test_v205.py`、`tools/test_v205_results.json`、`tools/test_v205_timing.json`、`CHANGELOG_V1.0.md`
