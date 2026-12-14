@@ -35,13 +35,18 @@ def detect_kind(path: str) -> str:
 
 
 def make_app_icon(custom_path: str = "") -> QIcon:
-    """生成软件图标：优先用用户指定的图片，否则画一个内置默认图标。"""
+    """生成软件图标：优先用用户指定的图片，其次用内置 .ico，最后画一个兜底图标。"""
     if custom_path:
         icon = QIcon(custom_path)
         if not icon.isNull():
             pix = icon.pixmap(64, 64)
             if not pix.isNull():
                 return icon
+    builtin = Path(__file__).with_name("blender.ico")
+    if builtin.exists():
+        icon = QIcon(str(builtin))
+        if not icon.isNull():
+            return icon
     pixmap = QPixmap(64, 64)
     pixmap.fill(Qt.transparent)
     painter = QPainter(pixmap)

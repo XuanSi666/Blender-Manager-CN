@@ -390,7 +390,6 @@ class SettingCard(QFrame):
         self.setObjectName("card")
         self.setCursor(Qt.PointingHandCursor)
         self.setMinimumHeight(96)
-        self.setToolTip(f"进入{title}")
         layout = QVBoxLayout(self)
         layout.setContentsMargins(14, 12, 14, 12)
         layout.setSpacing(6)

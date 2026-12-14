@@ -60,6 +60,9 @@ def main() -> None:
     app.setApplicationName(APP_NAME)
     app.setOrganizationName("BlenderManagerCN")
     app.setFont(QFont("Microsoft YaHei UI", 10))
+    # 先设置应用级图标，保证窗口、任务栏与对话框都使用内置 Blender 图标
+    from app.ui.wallpaper import make_app_icon
+    app.setWindowIcon(make_app_icon())
     # 载入 Qt 自带的中文翻译，让颜色选择器等标准对话框显示中文
     translator = QTranslator(app)
     if translator.load("qtbase_zh_CN",

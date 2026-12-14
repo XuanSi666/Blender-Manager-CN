@@ -369,7 +369,6 @@ class DataCard(QFrame):
         self._content: QWidget | None = None
         self.setObjectName("card")
         self.setCursor(Qt.PointingHandCursor)
-        self.setToolTip("点击查看详情")
         layout = QVBoxLayout(self)
         layout.setContentsMargins(16, 12, 16, 14)
         layout.setSpacing(8)
@@ -435,7 +434,6 @@ class DataCard(QFrame):
         self.badge.setPixmap(_draw_icon(module["icon"], self.accent).pixmap(22, 22))
         self.title_label.setText((custom_title or "").strip() or module["title"])
         self.subtitle_label.setText(module["subtitle"])
-        self.setToolTip("点击选择 .blend 工程文件" if self.module_key == "recent" else "点击查看详情")
         self.gear_button.setIcon(_draw_icon("gear", self.accent))
         self.gear_button.setStyleSheet(
             "QPushButton {"
@@ -641,7 +639,6 @@ class HomeTab(QFrame):
             f" border:1px solid {_rgba(accent, 0.38)}; border-radius:11px; }}"
             "QPushButton:hover {"
             f" background:{_rgba(accent, 0.26)}; border-color:{accent}; }}")
-        self.setToolTip(f"查看“{module['title']}”的详细参数")
 
     def set_summary(self, text: str) -> None:
         self._summary = text
@@ -805,7 +802,6 @@ class OverviewPage(BasePage):
         self.detail_card.setSizePolicy(QSizePolicy.Expanding, QSizePolicy.Expanding)
         self.detail_card.arrow.setVisible(False)
         self.detail_card.gear_button.setVisible(False)
-        self.detail_card.setToolTip("点击上方数据卡片查看各项二级参数")
         rows.addWidget(self.detail_card, 1)
         rows.setStretch(0, 0)
         rows.setStretch(1, 1)

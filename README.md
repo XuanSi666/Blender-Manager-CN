@@ -69,6 +69,8 @@ Blender 管家把“版本、插件、偏好、测试、备份”放在同一个
 - **自适应布局**：表格列宽随窗口变化，优先补足显示不全的文字列，再平均分配剩余空间。
 - **高 DPI 支持**：默认窗口按 2330×1540 物理像素打开，并随屏幕缩放比例自动换算。
 - **便携运行**：便携版数据写入程序目录下的 `data\`，整个文件夹拷走即可继续使用。
+- **界面提示精简**：去掉多余的鼠标悬停提示，减少遮挡与闪烁。
+- **内置应用图标**：exe 内嵌 Blender 图标，资源管理器与任务栏显示一致。
 
 ## 下载与安装
 
@@ -90,14 +92,20 @@ python launcher.py
 
 ### 自行打包便携版
 
+直接双击 `build_portable.bat` 即可（已包含图标与资源文件），等价命令：
+
 ```powershell
 python -m PyInstaller --noconfirm --clean --windowed --name BlenderManagerCN `
+  --icon "app/ui/blender.ico" `
   --add-data "app/ui/blender_logo_mask.png;app/ui" `
+  --add-data "app/ui/blender.ico;app/ui" `
   --add-data "app/core/bridge/bm_bridge.py;app/core/bridge" `
   app/main.py
 ```
 
 打包完成后，在 `dist\BlenderManagerCN\` 中新建空文件 `portable.flag` 和空目录 `data\`，即可作为便携版分发。
+
+> `app/ui/blender.ico` 是软件默认图标，打包时通过 `--icon` 内嵌进 exe；缺少它时资源管理器与任务栏会显示系统通用图标。
 
 ## 使用说明
 
